@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Default light theme variables - ADJUST THESE TO YOUR THEME */
+    --background: 0 0% 100%; /* white */
+    --foreground: 240 10% 3.9%; /* near black */
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+
+    --primary: 240 5.9% 10%; /* Example: dark blue/black */
+    --primary-foreground: 0 0% 98%; /* Example: light gray */
+
+    --secondary: 240 4.8% 95.9%; /* Example: light gray */
+    --secondary-foreground: 240 5.9% 10%; /* Example: dark blue/black */
+
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%; /* Example: gray */
+
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+
+    --destructive: 0 84.2% 60.2%; /* Example: red */
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 5.9% 90%; /* Example: light gray border */
+    --input: 240 5.9% 90%;
+    --ring: 240 5.9% 10%; /* Focus ring color */
+
+    --radius: 0.5rem; /* Default border radius */
+
+    /* Add any custom variables like --chart-* or --sidebar-* here */
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 70% 50%;
+
+    --sidebar-background: 0 0% 98%; /* Example light gray */
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Dark theme variables - ADJUST THESE TO YOUR THEME */
+    --background: 240 10% 3.9%; /* near black */
+    --foreground: 0 0% 98%; /* light gray */
+
+    --card: 240 10% 3.9%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 3.9%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 98%; /* light gray */
+    --primary-foreground: 240 5.9% 10%; /* dark blue/black */
+
+    --secondary: 240 3.7% 15.9%; /* dark gray */
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 3.7% 15.9%;
+    --muted-foreground: 240 5% 64.9%; /* lighter gray */
+
+    --accent: 240 3.7% 15.9%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 30.6%; /* darker red */
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 3.7% 15.9%;
+    --input: 240 3.7% 15.9%;
+    --ring: 0 0% 98%; /* Focus ring color */
+
+    /* Add dark versions for custom variables */
+    --chart-1: 220 70% 60%;
+
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    /* Enable font smoothing */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
